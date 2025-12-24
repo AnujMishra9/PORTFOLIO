@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anuj Mishra | Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="theme-toggle" onclick="toggleTheme()">🌗</div>
+
+<div class="wrapper glass">
+  <div class="header">
+    <img src="my.image.jpg" class="profile">
+
+    <div>
+      <h1>Anuj Mishra</h1>
+      <p>Web Developer • Java Problem Solver</p>
+      <button class="resume-btn">Download Resume</button>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <nav>
+      <button class="tab-btn active" data-tab="about">About</button>
+      <button class="tab-btn" data-tab="skills">Skills</button>
+      <button class="tab-btn" data-tab="projects">Projects</button>
+      <button class="tab-btn" data-tab="contact">Contact</button>
+    </nav>
+
+    <!-- ABOUT -->
+    <div class="tab-content active" id="about">
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I am a passionate student learning <b>Web Development</b> and 
+          <b>Problem Solving in Java</b>. I enjoy building real-world projects.
+        </p>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="tab-content" id="skills">
+      <div class="card">
+        <h2>Skills</h2>
+
+        <div class="skill">
+          <span>HTML</span>
+          <div class="bar"><div style="--w: 90%"></div></div>
+        </div>
+
+        <div class="skill">
+          <span>CSS</span>
+          <div class="bar"><div style="--w: 80%"></div></div>
+        </div>
+
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="bar"><div style="--w: 70%"></div></div>
+        </div>
+
+        <div class="skill">
+          <span>Java</span>
+          <div class="bar"><div style="--w: 75%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="tab-content" id="projects">
+      <div class="card">
+        <h2>Projects</h2>
+        <ul id="projectList">
+          <li>Portfolio Website</li>
+          <li>Java Problem Solving Mini Programs</li>
+          <li>Basic Web Layout Page</li>
+        </ul>
+
+        <div class="add-box">
+          <input id="projectInput" placeholder="Add a new project">
+          <button onclick="addProject()">Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="tab-content" id="contact">
+      <div class="card">
+        <h2>Contact</h2>
+
+        <p>📌 2nd Year Student — GLA University</p>
+        <p>📧 Email: yourmail@gmail.com</p>
+        <p>📍 Mathura, Uttar Pradesh</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
